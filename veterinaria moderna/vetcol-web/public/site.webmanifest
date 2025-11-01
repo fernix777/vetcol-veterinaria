@@ -1,0 +1,21 @@
+{
+  "name": "Veterinaria VetCol",
+  "short_name": "VetCol",
+  "description": "Clínica veterinaria en Rafael Castillo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e4a5f",
+  "theme_color": "#1e4a5f",
+  "icons": [
+    {
+      "src": "/images/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
