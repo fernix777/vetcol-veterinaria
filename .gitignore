@@ -1,0 +1,41 @@
+# General dependencies and build outputs
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js build artifacts
+.next/
+**/.next/
+out/
+**/out/
+build/
+**/build/
+
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Vercel / deployment
+.vercel
+**/.vercel
+
+# IDE and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# TypeScript incremental builds
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Misc
+coverage/
+**/coverage/
